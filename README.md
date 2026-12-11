@@ -64,7 +64,7 @@ mv ~/.config/nvim ~/.config/nvim.backup
 Clone the repository:
 bash
 
-git clone https://github.com/YOUR_USERNAME/nvim-config.git ~/.config/nvim
+git clone https://github.com/YargamCR/nvim-config.git ~/.config/nvim
 
 2. Launch Neovim
 bash
