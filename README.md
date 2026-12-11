@@ -1,88 +1,91 @@
 Neovim Configuration
 
-A personal, modular Neovim development environment built for productivity, simplicity, and a keyboard-driven workflow.
+A personal Neovim development environment designed for productivity, simplicity, and a keyboard-driven workflow.
 
-Designed primarily for Python, C++, and C#, with IDE-like features including LSP, autocomplete, syntax highlighting, code formatting, Git integration, and fuzzy finding.
+Primarily focused on Python, C++, and C#, with essential IDE features such as LSP, autocomplete, syntax highlighting, formatting, and Git integration.
 
-<p align="center"> <img src="https://img.shields.io/badge/Editor-Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" /> <img src="https://img.shields.io/badge/Platform-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" /> <img src="https://img.shields.io/badge/Language-Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" /> </p>
+<p align="center"> <img src="https://img.shields.io/badge/Neovim-0.13-57A143?style=flat-square&logo=neovim&logoColor=white" /> <img src="https://img.shields.io/badge/Platform-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" /> <img src="https://img.shields.io/badge/Config-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" /> </p>
+Contents
+
+    Overview
+    Features
+    Supported Languages
+    Requirements
+    Installation
+    Keybindings
+    Plugins
+    Project Structure
+    Workflow
+    Roadmap
+    License
+
 Overview
 
-The goal of this configuration is to transform Neovim into a lightweight yet powerful development environment without sacrificing performance or simplicity.
+The purpose of this configuration is to transform Neovim into a lightweight but powerful development environment.
 
-Instead of relying on a large IDE, this setup provides essential development tools directly inside the terminal.
+The setup focuses on providing essential IDE functionality without unnecessary complexity or excessive plugins.
 Features
-
-    Plugin Management: Lazy.nvim
-    Colorscheme: Tokyo Night
-    File Explorer: Neo-tree
-    Fuzzy Finder: Telescope
-    Syntax Highlighting: Treesitter
-    Language Server Protocol: Native Neovim LSP
-    Autocomplete: nvim-cmp
-    Code Formatting: Conform.nvim
-    Git Integration: Gitsigns
-    Status Line: Lualine
-
+Feature	Plugin
+Plugin management	lazy.nvim
+Colorscheme	Tokyo Night
+File explorer	Neo-tree
+Fuzzy finder	Telescope
+Syntax highlighting	Treesitter
+Language support	Native LSP
+Autocomplete	nvim-cmp
+Code formatting	Conform.nvim
+Git integration	Gitsigns
+Status line	Lualine
 Supported Languages
-Language	LSP	Formatter	Main Toolchain
-Python	Pyright	Ruff	Python
-C	Clangd	Clang-format	GCC
-C++	Clangd	Clang-format	G++
-C#	OmniSharp	CSharpier	.NET SDK
+Language	Language Server	Formatter
+Python	Pyright	Ruff
+C	Clangd	Clang-format
+C++	Clangd	Clang-format
+C#	OmniSharp	CSharpier
 Requirements
 
-Before installing, make sure you have:
-
     Ubuntu Linux
-    Neovim 0.12 or newer
+    Neovim 0.12+
     Git
-    A C/C++ compiler
     Python 3
+    GCC / G++
     .NET SDK
-    Node.js (if required by your language servers)
     Tree-sitter CLI
 
+Additional dependencies may be required by individual language servers and plugins.
 Installation
-1. Install Neovim
+1. Clone the repository
 
-Install a recent version of Neovim.
-
-Verify your installation:
-bash
-
-nvim --version
-
-2. Back up your existing configuration
+Back up your existing configuration if necessary:
 bash
 
 mv ~/.config/nvim ~/.config/nvim.backup
 
-Skip this step if you don't have an existing configuration.
-3. Clone this repository
+Clone the repository:
 bash
 
 git clone https://github.com/YOUR_USERNAME/nvim-config.git ~/.config/nvim
 
-4. Launch Neovim
+2. Launch Neovim
 bash
 
 nvim
 
-Lazy.nvim will automatically install itself and load the plugins.
+Lazy.nvim will automatically bootstrap and install the configured plugins.
 
 Synchronize plugins:
 vim
 
 :Lazy sync
 
-5. Install language servers
+3. Install language servers
 
 Open Mason:
 vim
 
 :Mason
 
-Install the following:
+Install:
 
     pyright
     clangd
@@ -90,54 +93,57 @@ Install the following:
     ruff
     csharpier
 
-Make sure the required compilers, runtimes, and formatters are available on your system.
+Make sure the corresponding compilers and runtimes are installed separately.
 Keybindings
 
-The leader key is set to Space.
-File Navigation
-Shortcut	Description
+The leader key is Space.
+Navigation
+Shortcut	Action
 Space + e	Toggle file explorer
 Space + ff	Find files
-Space + fg	Search project contents
-Space + fb	List open buffers
-LSP & Code Navigation
-Shortcut	Description
+Space + fg	Search project
+Space + fb	Find open buffers
 gd	Go to definition
 gr	Find references
 K	Show documentation
+Code Actions
+Shortcut	Action
 Space + rn	Rename symbol
 Space + ca	Code actions
+Space + f	Format code
 Editing
-Shortcut	Description
-i	Enter insert mode
-Esc	Return to normal mode
+Shortcut	Action
+i	Insert mode
+Esc	Normal mode
 u	Undo
 Ctrl + r	Redo
 dd	Delete line
 yy	Copy line
 p	Paste
-Ctrl + s	Save file
-Space + f	Format code
+Ctrl + s	Save
 Window Management
-Shortcut	Description
-Ctrl + h	Move to left window
-Ctrl + j	Move to lower window
-Ctrl + k	Move to upper window
-Ctrl + l	Move to right window
-Plugin Overview
-Plugin	Purpose
+Shortcut	Action
+Ctrl + h	Move left
+Ctrl + j	Move down
+Ctrl + k	Move up
+Ctrl + l	Move right
+Ctrl + w, then >	Increase width
+Ctrl + w, then <	Decrease width
+Ctrl + w, then =	Equalize windows
+Plugins
+Plugin	Description
 lazy.nvim	Plugin manager
 tokyonight.nvim	Colorscheme
 neo-tree.nvim	File explorer
 telescope.nvim	Fuzzy finder
 nvim-treesitter	Syntax highlighting
 nvim-lspconfig	LSP configurations
-mason.nvim	Language server installer
+mason.nvim	Tool installer
 nvim-cmp	Autocomplete
 conform.nvim	Code formatting
 gitsigns.nvim	Git integration
 lualine.nvim	Status line
-Configuration Structure
+Project Structure
 text
 
 nvim/
@@ -146,47 +152,36 @@ nvim/
 ├── README.md
 └── .gitignore
 
-The configuration is currently maintained in a single init.lua file to keep things straightforward.
+The configuration currently uses a single init.lua file. Modularization is planned as the configuration grows.
+Workflow
 
-As the setup grows, it can be separated into modular Lua files.
-Development Workflow
+My typical development workflow:
 
-My typical workflow:
-
-    Open a project using Neovim.
-    Navigate files with Neo-tree.
+    Open a project in Neovim.
+    Navigate files using Neo-tree.
     Search files and code using Telescope.
     Write code with LSP autocomplete.
     Navigate definitions and references.
     Format code using Conform.
-    Run programs through the integrated terminal.
-    Manage changes using Git.
+    Run programs using the integrated terminal.
+    Track changes using Git.
 
-Future Improvements
+Roadmap
 
-Planned additions:
+Future improvements:
 
-    Debugging with nvim-dap
-    Better terminal integration
-    Improved snippets
-    More advanced Git workflows
-    Modular configuration structure
-    Additional language support
-    Improved project management
+    Debugging with nvim-dap.
+    Improved terminal integration.
+    Better code snippets.
+    Advanced Git integration.
+    Modular Lua configuration.
+    Additional language support.
+    Improved project management.
 
-Philosophy
-
-Keep it simple. Keep it fast. Stay productive.
-
-This configuration is continuously evolving as I learn more about Neovim and improve my development workflow.
-
-Feel free to explore, use, and adapt it.
 License
 
 MIT License.
 
-Feel free to fork, modify, and use this configuration for your own development environment.
+Feel free to fork, modify, and adapt this configuration to your own workflow.
 
-License
-
-This configuration is available for anyone to use, modify, and improve.
+<p align="center"> <i>Keep it simple. Keep it fast. Stay productive.</i> </p>
