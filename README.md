@@ -104,7 +104,7 @@ dd	Delete line
 yy	Copy line
 p	Paste
 Ctrl + S	Save
-Space + f	Format code
+Space + f	Format 
 Window Management
 Shortcut	Action
 Ctrl + h	Move left
