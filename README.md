@@ -143,8 +143,6 @@ nvim-cmp	Autocomplete
 conform.nvim	Code formatting
 gitsigns.nvim	Git integration
 lualine.nvim	Status line
-Project Structure
-text
 
 nvim/
 ├── init.lua
