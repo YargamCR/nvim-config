@@ -96,53 +96,50 @@ Install:
 Make sure the corresponding compilers and runtimes are installed separately.
 Keybindings
 
-The leader key is Space.
+Keybindings
+
+The leader key is <kbd>Space</kbd>.
+
+Keybindings
+
+The leader key is <kbd>Space</kbd>.
+
 Navigation
-Shortcut	Action
-Space + e	Toggle file explorer
-Space + ff	Find files
-Space + fg	Search project
-Space + fb	Find open buffers
-gd	Go to definition
-gr	Find references
-K	Show documentation
+
+<table> <thead> <tr><th>Shortcut</th><th>Description</th></tr> </thead> <tbody> <tr><td><kbd>Space</kbd> + <kbd>e</kbd></td><td>Toggle file explorer</td></tr> <tr><td><kbd>Space</kbd> + <kbd>ff</kbd></td><td>Find files</td></tr> <tr><td><kbd>Space</kbd> + <kbd>fg</kbd></td><td>Search project</td></tr> <tr><td><kbd>Space</kbd> + <kbd>fb</kbd></td><td>Find open buffers</td></tr> <tr><td><kbd>gd</kbd></td><td>Go to definition</td></tr> <tr><td><kbd>gr</kbd></td><td>Find references</td></tr> <tr><td><kbd>K</kbd></td><td>Show documentation</td></tr> </tbody> </table>
+
 Code Actions
-Shortcut	Action
-Space + rn	Rename symbol
-Space + ca	Code actions
-Space + f	Format code
+
+<table> <thead> <tr><th>Shortcut</th><th>Description</th></tr> </thead> <tbody> <tr><td><kbd>Space</kbd> + <kbd>rn</kbd></td><td>Rename symbol</td></tr> <tr><td><kbd>Space</kbd> + <kbd>ca</kbd></td><td>Code actions</td></tr> <tr><td><kbd>Space</kbd> + <kbd>f</kbd></td><td>Format code</td></tr> </tbody> </table>
+
 Editing
-Shortcut	Action
-i	Insert mode
-Esc	Normal mode
-u	Undo
-Ctrl + r	Redo
-dd	Delete line
-yy	Copy line
-p	Paste
-Ctrl + s	Save
+
+<table> <thead> <tr><th>Shortcut</th><th>Description</th></tr> </thead> <tbody> <tr><td><kbd>i</kbd></td><td>Enter insert mode</td></tr> <tr><td><kbd>Esc</kbd></td><td>Return to normal mode</td></tr> <tr><td><kbd>u</kbd></td><td>Undo</td></tr> <tr><td><kbd>Ctrl + r</kbd></td><td>Redo</td></tr> <tr><td><kbd>dd</kbd></td><td>Delete line</td></tr> <tr><td><kbd>yy</kbd></td><td>Copy line</td></tr> <tr><td><kbd>p</kbd></td><td>Paste</td></tr> <tr><td><kbd>Ctrl + s</kbd></td><td>Save</td></tr> </tbody> </table>
+
 Window Management
-Shortcut	Action
-Ctrl + h	Move left
-Ctrl + j	Move down
-Ctrl + k	Move up
-Ctrl + l	Move right
-Ctrl + w, then >	Increase width
-Ctrl + w, then <	Decrease width
-Ctrl + w, then =	Equalize windows
+
+<table> <thead> <tr><th>Shortcut</th><th>Description</th></tr> </thead> <tbody> <tr><td><kbd>Ctrl + h</kbd></td><td>Move left</td></tr> <tr><td><kbd>Ctrl + j</kbd></td><td>Move down</td></tr> <tr><td><kbd>Ctrl + k</kbd></td><td>Move up</td></tr> <tr><td><kbd>Ctrl + l</kbd></td><td>Move right</td></tr> <tr><td><kbd>Ctrl + w</kbd>, then <kbd>&gt;</kbd></td><td>Increase width</td></tr> <tr><td><kbd>Ctrl + w</kbd>, then <kbd>&lt;</kbd></td><td>Decrease width</td></tr> <tr><td><kbd>Ctrl + w</kbd>, then <kbd>=</kbd></td><td>Equalize windows</td></tr> </tbody> </table>
+
 Plugins
-Plugin	Description
-lazy.nvim	Plugin manager
-tokyonight.nvim	Colorscheme
-neo-tree.nvim	File explorer
-telescope.nvim	Fuzzy finder
-nvim-treesitter	Syntax highlighting
-nvim-lspconfig	LSP configurations
-mason.nvim	Tool installer
-nvim-cmp	Autocomplete
-conform.nvim	Code formatting
-gitsigns.nvim	Git integration
-lualine.nvim	Status line
+Plugin Manager
+
+<table> <tr><th>Plugin</th><th>Description</th></tr> <tr><td><code>lazy.nvim</code></td><td>Plugin manager</td></tr> </table>
+
+Interface
+
+<table> <tr><th>Plugin</th><th>Description</th></tr> <tr><td><code>tokyonight.nvim</code></td><td>Colorscheme</td></tr> <tr><td><code>neo-tree.nvim</code></td><td>File explorer</td></tr> <tr><td><code>lualine.nvim</code></td><td>Status line</td></tr> </table>
+
+Navigation
+
+<table> <tr><th>Plugin</th><th>Description</th></tr> <tr><td><code>telescope.nvim</code></td><td>Fuzzy finder</td></tr> </table>
+
+Development Tools
+
+<table> <tr><th>Plugin</th><th>Description</th></tr> <tr><td><code>nvim-treesitter</code></td><td>Syntax highlighting</td></tr> <tr><td><code>nvim-lspconfig</code></td><td>LSP configuration</td></tr> <tr><td><code>mason.nvim</code></td><td>Language server and tool installer</td></tr> <tr><td><code>nvim-cmp</code></td><td>Autocomplete</td></tr> <tr><td><code>conform.nvim</code></td><td>Code formatting</td></tr> </table>
+
+Git
+
+<table> <tr><th>Plugin</th><th>Description</th></tr> <tr><td><code>gitsigns.nvim</code></td><td>Git integration</td></tr> </table>
 
 nvim/
 ├── init.lua
